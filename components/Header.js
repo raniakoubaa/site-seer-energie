@@ -26,7 +26,7 @@ export default function Header() {
     return () => window.removeEventListener('keydown', touche);
   }, []);
 
-  const logo = <a href="#accueil" className="logo" onClick={fermer}><img src="/seer-logo-rond.png" alt="Seer Energie" width="64" height="64" /></a>;
+  const logo = <a href="#accueil" className="logo" onClick={fermer}><img src="/logo.png" alt="Seer Energie" width="64" height="64" /></a>;
 
   return (
     <>
