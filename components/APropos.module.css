@@ -1,0 +1,18 @@
+.section { background: linear-gradient(135deg, #f2f8ff, #eefaf2); }
+.grille { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; text-align: left; }
+.visuel { position: relative; }
+.visuel::before { content: ""; position: absolute; inset: -18px 40px 40px -18px; border-radius: 28px; background: linear-gradient(135deg, var(--bleu), var(--vert)); }
+.visuel img { position: relative; display: block; width: 100%; height: 500px; object-fit: cover; object-position: bottom; border-radius: 28px; box-shadow: 0 24px 50px #0d2b4e40; }
+.badge { position: absolute; right: -16px; bottom: 30px; padding: 16px 26px; border-radius: 20px; background: var(--jaune); color: var(--bleu); text-align: center; box-shadow: 0 14px 30px #0004; animation: flotte 4s ease-in-out infinite; }
+.badge strong { display: block; font-size: 40px; line-height: 1.1; }
+.label { display: inline-block; padding: 6px 18px; margin-bottom: 16px; border-radius: 30px; background: #2e9e5b1f; color: #17703d; font-weight: 700; }
+.grille h2 { text-align: left; font-size: clamp(30px, 3.6vw, 46px); color: var(--bleu); }
+.grille h2::after { margin-left: 0; }
+.grille h2 em { font-style: normal; color: var(--vert); }
+.liste { display: grid; gap: 14px; margin: 26px 0 30px; }
+.liste .avantage { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border: 0; border-left: 5px solid var(--jaune); }
+.liste .avantage:hover { translate: 8px 0; }
+.avantage span { flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #eef6ff; font-size: 26px; }
+.avantage p { font-weight: 700; }
+@keyframes flotte { 50% { translate: 0 -12px; } }
+@media (max-width: 850px) { .grille { grid-template-columns: 1fr; gap: 40px; } .visuel img { height: 360px; } .badge { right: 8px; } }

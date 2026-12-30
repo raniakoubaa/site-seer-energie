@@ -1,0 +1,6 @@
+#contact.alt { background: linear-gradient(120deg, #0d2b4eee, #137a4fdd), url('/photos/chantier-2.jpg') center / cover; }
+#contact h2 { color: #fff; }
+#contact form { background: #fff; padding: 32px; border-radius: 24px; max-width: 580px; box-shadow: 0 24px 60px #0006; }
+#contact .apercu-titre { font-weight: 700; color: var(--bleu); }
+#contact .apercu { white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.6 system-ui, sans-serif; background: #e7f9dd; color: #17261c; padding: 14px 16px; border-radius: 14px 14px 14px 2px; }
+#contact form .btn { background: #25d366; color: #06331a; }

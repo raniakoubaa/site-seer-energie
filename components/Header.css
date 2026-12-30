@@ -1,0 +1,21 @@
+.burger, .tiroir-tete, .voile-menu { display: none; }
+@media (max-width: 850px) {
+  .burger { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 46px; height: 46px; padding: 0 9px; border: 0; background: none; cursor: pointer; }
+  .burger span { height: 3px; border-radius: 3px; background: var(--bleu); }
+  .voile-menu { display: block; position: fixed; inset: 0; background: #0007; z-index: 20; }
+  header nav.tiroir { display: flex; flex-direction: column; align-items: stretch; gap: 0; position: fixed; top: 0; right: 0; bottom: 0; width: min(320px, 85vw); padding: 20px 24px; background: #fff; overflow-y: auto; z-index: 21; transform: translateX(100%); visibility: hidden; transition: transform .35s, visibility .35s; }
+  header nav.tiroir.ouvert { transform: none; visibility: visible; }
+  .tiroir-tete { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+  .tiroir-tete button { border: 0; background: none; font-size: 26px; cursor: pointer; }
+  nav.tiroir > a:not(.btn) { padding: 18px 0; border-bottom: 1px solid #e8e8e8; }
+  nav.tiroir > .btn { margin-top: 24px; text-align: center; }
+}
+
+/* Barre du haut */
+div.topbar { background: #19252f; color: #a9b4bd; padding-block: 10px; flex-wrap: wrap; }
+.topbar .infos, .topbar .sociaux { display: flex; flex-wrap: wrap; gap: 8px 34px; }
+.topbar .sociaux { gap: 26px; }
+.topbar a { display: inline-flex; align-items: center; gap: 8px; transition: color .25s; }
+.topbar a:hover { color: #fff; }
+.topbar .infos svg { color: #2f9fe0; }
+@media (max-width: 600px) { div.topbar { justify-content: center; font-size: 13px; } .topbar .infos { justify-content: center; } }

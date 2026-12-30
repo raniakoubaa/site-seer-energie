@@ -1,0 +1,7 @@
+.galerie .vignette { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; overflow: hidden; }
+.plein { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: #000e; }
+.plein img { position: absolute; inset: 0; margin: auto; max-width: 94%; max-height: 90%; }
+.plein button { position: absolute; width: 52px; height: 52px; border: 0; border-radius: 50%; background: #fff; color: #0d2b4e; font-size: 26px; cursor: pointer; }
+.plein .fermer { top: 16px; right: 16px; }
+.plein .avant { left: 12px; top: calc(50% - 26px); }
+.plein .apres { right: 12px; top: calc(50% - 26px); }
